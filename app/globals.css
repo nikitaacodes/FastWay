@@ -1,0 +1,23 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+@import "tailwindcss";
+
+.textured-bg {
+  background-color: #0a1b2d; /* dark base */
+  background-image: radial-gradient(
+    rgba(255, 255, 255, 0.08) 1px,
+    transparent 1px
+  );
+}
+
+body {
+  font-family: "Inter", Arial, Helvetica, sans-serif;
+}
+
+.primary {
+  background-color: rgb(9, 113, 218);
+  color: white;
+}
+
+.primary-text {
+  color: rgb(9, 113, 218);
+}
