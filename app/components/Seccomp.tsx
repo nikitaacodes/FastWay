@@ -1,136 +1,109 @@
 import Image from "next/image";
 
-export default function seccomp() {
+export default function Seccomp() {
   return (
-    <div>
-      <div className="flex flex-col bg-white items-center">
-        <div className="flex flex-col items-center text-center justify-center min-h-[40vh]">
-          {/* upper headline center text */}
+    <div className="py-[80px] bg-white w-full overflow-x-hidden">
+      <div className="flex flex-col items-center w-full">
+        {/* Headline */}
+        <div className="flex flex-col items-center text-center justify-center min-h-[40vh] gap-4 px-6 md:px-0 w-full max-w-[784px]">
           <p className="primary-text font-semibold text-[16px]">
             SECURITY & COMPLIANCE
           </p>
-          <p className="text-[48px] font-medium text-black">
-            Enterpise-Grade Protection for Your Business
-          </p>
-          <p className="text-gray-600 text-[18px] max-w-xl">
-            Our platform is designed to meet the highest industry standards,
-            ensuring your transactions, customer data, and financial operations
-            remain secure and fully compliant with global regulations.{" "}
+          <h1 className="text-[32px] md:text-[48px] font-medium text-black leading-tight">
+            Enterprise-Grade Protection for Your Business
+          </h1>
+          <p className="text-gray-600 text-[16px] md:text-[18px] max-w-[90%] md:max-w-xl">
+            Our platform meets top industry standards, keeping transactions,
+            customer data, and financial operations secure and compliant.
           </p>
         </div>
 
-        <div className="w-full mx-auto gap-6 flex justify-center flex-row">
-          {/* text container */}
-          <div className=" py-7">
-            <div className="w-129.75">
-              <div className="py-4 pl-5 gap-8">
-                <div>
-                  {" "}
-                  <p className="text-[18px] font-medium">
-                    {" "}
-                    End-to-End Encryption
-                  </p>
-                </div>
-                <p className="text-[18x] text-rgb[(96,96,96)] opacity-60 ">
-                  Every transaction is encrypted, safeguarding sensitive
-                  financial data from unauthorized access.{" "}
+        {/* Content Row */}
+        <div className="w-full flex justify-center px-6 md:px-[80px] mt-10">
+          <div className="w-full max-w-[1100px] flex flex-row justify-between gap-6">
+            {/* Text Cards */}
+            <div className="flex flex-col gap-6 w-full md:w-1/2">
+              <div className="border border-gray-300 rounded-2xl p-5 flex flex-col gap-2 w-full">
+                <p className="text-[18px] font-medium text-black">
+                  End-to-End Encryption
+                </p>
+                <p className="text-gray-600 text-[16px] opacity-60">
+                  Every transaction is encrypted, shielding financial data from
+                  unauthorized access.
                 </p>
               </div>
 
-              <div className="py-4 pl-5 gap-8">
-                <div>
-                  {" "}
-                  <p className="text-[18px] font-medium">
-                    PCI DSS Level 1 Compliance
-                  </p>
-                </div>
-                <p className="text-[18x] text-rgb[(96,96,96)] opacity-60 ">
-                  Ensuring the highest level of payment security for processing
-                  transactions.
+              <div className="border border-gray-300 rounded-2xl p-5 flex flex-col gap-2 w-full">
+                <p className="text-[18px] font-medium text-black">
+                  PCI DSS Level 1 Compliance
+                </p>
+                <p className="text-gray-600 text-[16px] opacity-60">
+                  Highest-tier payment security for processing transactions
+                  safely.
                 </p>
               </div>
 
-              <div className="py-4 pl-5 gap-8">
-                <div>
-                  {" "}
-                  <p className="text-[18px] font-medium">
-                    AI-Powered Fraud Detection
-                  </p>
-                </div>
-                <p className="text-[18x] text-rgb[(96,96,96)] opacity-60 ">
-                  Advanced machine learning models analyze transaction patterns
-                  to detect and prevent fraudulent activities in real-time.
+              <div className="border border-gray-300 rounded-2xl p-5 flex flex-col gap-2 w-full">
+                <p className="text-[18px] font-medium text-black">
+                  AI-Powered Fraud Detection
+                </p>
+                <p className="text-gray-600 text-[16px] opacity-60">
+                  ML models analyze patterns to detect and block fraud in
+                  real-time.
                 </p>
               </div>
 
-              <div className="py-4 pl-5 gap-8">
-                <div>
-                  {" "}
-                  <p className="text-[18px] font-medium">
-                    Regulatory Compliance (KYC, AML, PSD2)
-                  </p>
-                </div>
-                <p className="text-[18x] text-rgb[(96,96,96)] opacity-60 ">
-                  Built-in compliance solutions to meet global financial
-                  regulations and ensure a seamless user verification process.
+              <div className="border border-gray-300 rounded-2xl p-5 flex flex-col gap-2 w-full">
+                <p className="text-[18px] font-medium text-black">
+                  Regulatory Compliance
+                </p>
+                <p className="text-gray-600 text-[16px] opacity-60">
+                  Built-in support for KYC, AML, PSD2 and global financial
+                  regulations.
                 </p>
               </div>
             </div>
-          </div>
 
-          {/* image container */}
-          <div className="py-7 ">
-            <Image
-              src="/seccomp.svg"
-              alt="Global Payments"
-              width={350}
-              height={350}
-              className="w-auto h-auto"
-            />
+            {/* Image */}
+            <div className="hidden md:flex justify-center items-center w-1/2">
+              <Image
+                src="/seccomp.svg"
+                alt="Security illustration"
+                width={500}
+                height={450}
+                className="w-auto h-auto"
+                priority
+              />
+            </div>
           </div>
         </div>
 
-        <div className="flex flex-row mx-auto w-full justify-around">
-          <div>
-            {" "}
-            <Image
-              src="/logoipsum.svg"
-              alt="Global Payments"
-              width={220}
-              height={40}
-              className="w-auto h-auto"
-            />{" "}
-          </div>
-          <div>
-            {" "}
-            <Image
-              src="/logoipsum.svg"
-              alt="Global Payments"
-              width={220}
-              height={40}
-              className="w-auto h-auto"
-            />{" "}
-          </div>
-          <div>
-            {" "}
-            <Image
-              src="/logoipsum.svg"
-              alt="Global Payments"
-              width={220}
-              height={40}
-              className="w-auto h-auto"
-            />{" "}
-          </div>{" "}
-          <div>
-            {" "}
-            <Image
-              src="/logoipsum.svg"
-              alt="Global Payments"
-              width={220}
-              height={40}
-              className="w-auto h-auto"
-            />{" "}
-          </div>
+        {/* Bottom Logos */}
+        <div className="flex flex-row flex-wrap justify-center items-center gap-6 mt-16 px-6">
+          <Image
+            src="/logoipsum.svg"
+            alt="partner logo"
+            width={200}
+            height={40}
+          />
+          <Image
+            src="/logoipsum.svg"
+            alt="partner logo"
+            width={200}
+            height={40}
+          />
+          <Image
+            src="/logoipsum.svg"
+            alt="partner logo"
+            width={200}
+            height={40}
+          />
+          <Image
+            src="/logoipsum.svg"
+            alt="partner logo"
+            width={200}
+            height={40}
+          />
         </div>
       </div>
     </div>

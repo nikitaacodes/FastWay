@@ -1,11 +1,20 @@
 import Link from "next/link";
+import Image from "next/image";
+
 export default function Footer() {
   return (
     <div className="w-full bg-white px-25 py-14">
       <div className="gap-30 flex flex-col justify-between">
         <div className="flex flex-row justify-between">
           <div>
-            <p>LOGO</p>
+            <Image
+              src="/Logob.svg"
+              alt="logo"
+              width={100}
+              height={80}
+              priority
+            />
+
             <p>support@ginech.com</p>
           </div>
           <div className="flex flex-col gap-6">

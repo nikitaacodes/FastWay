@@ -1,8 +1,18 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 Finech — Next-Gen Finance Infrastructure UI
 
-## Getting Started
+This project is built with **Next.js 16.1.1 (App Router)** and bootstrapped using `create-next-app`.
+The UI is styled with **Tailwind CSS (latest utilities)** and includes custom design layers like:
 
-First, run the development server:
+- **Grey dot structured background** using `.textured-bg`
+- **Curved U-shaped gradient sections** using `.u-gradient-bg`
+- **Mobile-friendly navbar drawer menu (blank icon placeholder)**
+- **Component-based vertical section flow**
+
+---
+
+## 🛠 Getting Started
+
+Run the development server locally:
 
 ```bash
 npm run dev
@@ -14,23 +24,41 @@ pnpm dev
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open the app in your browser when it starts:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- Localhost preview runs on the default Next port
+- The page updates automatically when you edit files inside `app/`
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🎨 Tech Stack Used
 
-To learn more about Next.js, take a look at the following resources:
+This is a frontend-focused UI project using:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Next.js (React framework for production apps)**
+- **Tailwind CSS for styling**
+- **next/image for optimized image rendering**
+- **next/link for internal routing**
+- **Custom CSS layers for gradient + dot structure**
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+All components are written in `app/components/` and imported into the main page.
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🧠 Project Architecture
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The page layout follows this hierarchy:
+
+```
+Navbar  →  Hero Section  →  Feature Sections  →  Success Stories  →  Finance CTA  →  Footer
+```
+
+- `Navbar` and `HeroCart` span the full screen width and align at edges on mobile
+- Other sections manage their own spacing and remain vertically responsive
+- Fixed width elements are avoided at mobile breakpoints to prevent layout overflow
+
+---
+
+## 🌐 Deployment
+
+This project is fully compatible with **Vercel deployment**.

@@ -2,11 +2,23 @@
 @import "tailwindcss";
 
 .textured-bg {
-  background-color: #0a1b2d; /* dark base */
+  background-color: #0a1b2d;
   background-image: radial-gradient(
-    rgba(255, 255, 255, 0.08) 1px,
-    transparent 1px
+    circle,
+    rgba(180, 180, 180, 0.2) 1px,
+    transparent 4px
   );
+  background-size: 40px 40px;
+}
+.u-gradient-bg {
+  background: linear-gradient(
+    to bottom,
+    rgba(10, 27, 45, 0.99),
+    /* dark blue outside with 95% opacity */ rgba(9, 113, 218, 0.5),
+    rgba(255, 255, 255, 0.5) /* white inside with 85% opacity */
+  );
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
 }
 
 body {
